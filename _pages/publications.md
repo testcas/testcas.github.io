@@ -12,7 +12,7 @@ author_profile: true
 {% include base_path %}
 ## Working Papers
 
-### [Is an Image Worth a Thousand Votes? Evidence from a Natural Experiment in Political Advertising](http://testcas.github.io/files/EstebanCasanelles_PolAdv.pdf)
+### [The Electoral Effects of Street Advertising: Quasi-Experimental Evidence from Barcelona](http://testcas.github.io/files/EstebanCasanelles_PolAdv.pdf)
 
 This paper examines the causal effects of electoral campaigns on voting behavior in multi-party democracies, where voters choose among parties differing along multiple dimensions. Using novel geolocated data on street-level ads, I find that an increase in ads significantly increases a party’s vote share. The impact is heterogeneous across party and voter types, being larger for new parties and candidates, and more persuasive for ideologically aligned voters. The analysis supports ad salience and informativeness as the main mechanisms underlying the effect. Finally, results also show spillover effects across parties, with ads benefiting other ideologically similar parties.
 
