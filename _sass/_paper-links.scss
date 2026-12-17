@@ -1,0 +1,21 @@
+/* ==========================================================================
+   Paper links (Published version · Working paper · ...)
+   ========================================================================== */
+
+.paper-links {
+  margin: 0 0 2em;
+
+  a {
+    display: inline-block;
+    margin: 0 0.5em 0.5em 0;
+    padding: 0.2em 0.8em;
+    font-size: 0.8em;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    text-decoration: none;
+
+    &:hover {
+      background: $border-color;
+    }
+  }
+}
