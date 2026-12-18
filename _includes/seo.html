@@ -113,6 +113,8 @@
       "worksFor": { "@type": "CollegeOrUniversity", "name": "King's College London" },
       "sameAs": [
         {{ site.author.googlescholar | jsonify }},
+        {{ site.author.orcid | jsonify }},
+        "https://www.linkedin.com/in/{{ site.author.linkedin }}",
         "https://bsky.app/profile/{{ site.author.bluesky }}",
         "https://github.com/{{ site.author.github }}"
       ]
