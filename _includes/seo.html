@@ -101,25 +101,21 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.og_image %}
+{% if page.url == "/" %}
   <script type="application/ld+json">
     {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
-    }
-  </script>
-{% endif %}
-
-{% if site.social %}
-  <script type="application/ld+json">
-    {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ seo_url | append: "/" | jsonify }},
+      "image": {{ site.author.avatar | prepend: "/images/" | prepend: seo_url | jsonify }},
+      "jobTitle": "Lecturer (Assistant Professor) in Economics and Policy",
+      "worksFor": { "@type": "CollegeOrUniversity", "name": "King's College London" },
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        "https://bsky.app/profile/{{ site.author.bluesky }}",
+        "https://github.com/{{ site.author.github }}"
+      ]
     }
   </script>
 {% endif %}
