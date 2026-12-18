@@ -19,3 +19,24 @@
     }
   }
 }
+
+/* Collapsible abstracts */
+
+details.abstract {
+  margin: 0 0 1em;
+
+  summary {
+    display: inline-block;
+    cursor: pointer;
+    font-size: 0.8em;
+    color: $link-color;
+
+    &:hover {
+      color: $link-color-hover;
+    }
+  }
+
+  > p {
+    margin-top: 0.5em;
+  }
+}

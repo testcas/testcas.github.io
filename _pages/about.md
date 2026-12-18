@@ -8,4 +8,6 @@ redirect_from:
   - /about.html
 ---
 
+I'm a Lecturer (Assistant Professor) in Economics and Policy at King's College London. I'm interested in Political Economy, Behavioral and Experimental Economics, and Applied Microeconomics.
+
 See my [research]({{ '/research/' | relative_url }}), [teaching]({{ '/teaching/' | relative_url }}) and [CV]({{ '/cv/' | relative_url }}).
